@@ -1,2 +1,2 @@
-﻿# Zarek Client pour Windows
-La version 0.0.2 utilise Minecraft Java 1.9.4. Télécharge **setup-client.exe** dans la dernière release pour installer le client. Avec Zarek Launcher, le bouton **JOUER** vérifie et installe les versions disponibles automatiquement.
+﻿# Zarek Client 0.0.2
+Le launcher installe la dernière version quand tu cliques sur **JOUER**. Pour une installation manuelle, décompresse entièrement **0.0.2.zip** dans le dossier %LOCALAPPDATA%\TimePrime\Zarek\versions\0.0.2 puis ouvre **jouer.bat**. Le client utilise Java 8 embarqué et Minecraft 1.9.4.
