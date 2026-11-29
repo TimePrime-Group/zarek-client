@@ -1,5 +1,5 @@
-# Zarek Client 0.0.11
-Le launcher installe la dernière version quand tu cliques sur **JOUER**. Pour une installation manuelle, décompresse entièrement **0.0.11.zip** dans le dossier %LOCALAPPDATA%\TimePrime\Zarek\versions\0.0.11 puis ouvre **jouer.bat**. Le client utilise Java 8 embarqué et Minecraft 1.9.4.
+# Zarek Client 0.0.12
+Le launcher installe la dernière version quand tu cliques sur **JOUER**. Pour une installation manuelle, décompresse entièrement **0.0.12.zip** dans le dossier %LOCALAPPDATA%\TimePrime\Zarek\versions\0.0.12 puis ouvre **jouer.bat**. Le client utilise Java 8 embarqué et Minecraft 1.9.4.
 
 
 Avec le launcher 0.0.2, Minecraft utilise le pseudo du profil sélectionné. Le lancement direct du script utilise Joueur par défaut.
@@ -13,3 +13,4 @@ Mods permet de régler Discord RPC, le TAB et douze indicateurs. Les arguments d
 
  Grille magnétique de 8 pixels dans Mods > Éditeur HUD.
  Dans Mods > Serveur : nom et adresse affichables dans le HUD. Dans Discord : partage facultatif du nom et de l’adresse du serveur.
+ Le chargement reprend le titre Zarek Client du menu principal.
