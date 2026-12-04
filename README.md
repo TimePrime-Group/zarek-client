@@ -1,5 +1,5 @@
-# Zarek Client 0.0.14
-Le launcher installe la dernière version quand tu cliques sur **JOUER**. Pour une installation manuelle, décompresse entièrement **0.0.14.zip** dans le dossier %LOCALAPPDATA%\TimePrime\Zarek\versions\0.0.14 puis ouvre **jouer.bat**. Le client utilise Java 8 embarqué et Minecraft 1.9.4.
+# Zarek Client 0.0.15
+Le launcher installe la dernière version quand tu cliques sur **JOUER**. Pour une installation manuelle, décompresse entièrement **0.0.15.zip** dans le dossier %LOCALAPPDATA%\TimePrime\Zarek\versions\0.0.15 puis ouvre **jouer.bat**. Le client utilise Java 8 embarqué et Minecraft 1.9.4.
 
 
 Avec le launcher 0.0.2, Minecraft utilise le pseudo du profil sélectionné. Le lancement direct du script utilise Joueur par défaut.
@@ -16,3 +16,4 @@ Mods permet de régler Discord RPC, le TAB et douze indicateurs. Les arguments d
  Le chargement reprend le titre Zarek Client du menu principal.
  Boussole, armure, potions, XYZ et recharge. Clic droit sur un HUD pour changer sa taille.
  Mods > Macros : texte ou commande, touche puis Enregistrer. Tab parcourt les suggestions.
+ En lancement direct, les mondes, serveurs et réglages se trouvent dans %APPDATA%\.zarek-client\1.9.4\Direct.
